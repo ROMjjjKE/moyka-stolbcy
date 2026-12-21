@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /politika.html
+Sitemap: https://moyka-stolbcy.by/sitemap.xml
