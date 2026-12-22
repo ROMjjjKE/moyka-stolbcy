@@ -1,177 +1,454 @@
-<!doctype html><html lang="ru"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Мойка и покраска авто в Столбцах — Кузнецов</title>
-<meta name="description" content="Мойка кузова и покраска авто в Столбцах, Минская область. ИП Кузнецов Валерий Александрович. Запись по телефону +375 (33) 637-47-64.">
-<link rel="canonical" href="https://moyka-stolbcy.by/index.html">
-<meta property="og:title" content="Мойка и покраска авто в Столбцах — Кузнецов">
-<meta property="og:description" content="Мойка кузова и покраска авто в Столбцах, Минская область. ИП Кузнецов Валерий Александрович. Запись по телефону +375 (33) 637-47-64.">
-<meta property="og:type" content="website"><meta property="og:locale" content="ru_BY">
-<meta property="og:url" content="https://moyka-stolbcy.by/index.html">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%235B4BE0'/%3E%3Cpath d='M9 21c3-6 11-6 14 0' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мойка крыш, заборов и фасадов, покраска и обработка дерева — Чистый дом</title>
+<meta name="description" content="Мойка крыш, заборов и фасадов, покраска поверхностей, обработка бань, саун, деревянных домов и террас. Минская область и Минск.">
 <style>
-:root{--paper:#F5F3FB;--ink:#1B1A28;--ink-2:#5D5A72;--violet:#5B4BE0;--aqua:#23B5AE;--line:rgba(27,26,40,.12)}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter',-apple-system,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
-img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-.top{background:var(--ink);color:#EFEDF9;font-size:13px}.top__in{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}.top a{color:#fff}
-.hdr{background:#fff;border-bottom:1px solid var(--line)}.hdr__in{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
-.logo b{font-family:'Bitter',Georgia,serif;font-size:23px}.logo span{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2);margin-top:4px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:16px;border:1px solid transparent}
-.btn--main{background:var(--violet);color:#fff}.btn--ghost{border-color:rgba(27,26,40,.24)}
-.strip{background:#fff;border-bottom:1px solid var(--line)}.strip__in{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
-.strip__in::-webkit-scrollbar{display:none}.strip a{white-space:nowrap;padding:13px 14px;font-size:14.5px;color:var(--ink-2);display:flex;align-items:center;min-height:46px;border-bottom:2px solid transparent}
-.strip a[aria-current]{color:var(--violet);border-bottom-color:var(--violet);font-weight:600}
+:root{
+  --paper:#FFFFFF; --soft:#F4F7F3; --line:#E3E7E1;
+  --ink:#161A17; --ink2:#5A635C;
+  --green:#217346; --green-l:#E7F2EA; --green-d:#17532F;
+  --blue:#1B6FC4; --blue-l:#E6F0FA; --blue-d:#12508F;
+  --purple:#6B2C91; --purple-l:#F2E9F8; --purple-d:#4E1F6B;
+  --yellow:#FFD84D; --yellow-d:#F0C21F;
+  --r:16px; --rl:22px;
+  --f:'Commissioner','Segoe UI',system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f);font-size:16.5px;line-height:1.6;color:var(--ink);background:var(--paper)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+h1,h2,h3{margin:0;line-height:1.04;letter-spacing:-.02em;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(27px,4.4vw,60px)}
+h2{font-size:clamp(23px,3.2vw,40px)}
+h3{font-size:clamp(18px,2vw,22px);letter-spacing:-.01em}
+p{margin:0}
+.w{max-width:1200px;margin:0 auto;padding:0 clamp(16px,3.2vw,32px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:12px;top:12px}
+
+/* верхняя полоса */
+.tb{background:var(--ink);color:#C9D1CB;font-size:13px}
+.tb .w{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:40px}
+.tb__l{display:flex;align-items:center;gap:8px}
+.tb b{color:#fff;font-weight:600}
+.tb a{color:var(--yellow);font-weight:700;white-space:nowrap}
+
+/* шапка */
+.hd{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.hd .w{display:flex;align-items:center;gap:16px;min-height:70px}
+.lg{display:flex;align-items:center;gap:11px;flex:none;min-width:0}
+.lg__m{width:40px;height:40px;border-radius:11px;background:var(--green);color:#fff;display:grid;place-items:center;flex:none}
+.lg b{display:block;font-size:17px;line-height:1.15;letter-spacing:-.01em}
+.lg span{display:block;font-size:11.5px;color:var(--ink2);letter-spacing:.06em;text-transform:uppercase}
+.hd__c{margin-left:auto;display:flex;align-items:center;gap:12px}
+.hd__p{display:flex;flex-direction:column;align-items:flex-end;line-height:1.2}
+.hd__p b{font-size:16.5px}
+.hd__p span{font-size:11.5px;color:var(--ink2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn--y{background:var(--yellow);color:var(--ink)}
+.btn--y:hover{background:var(--yellow-d);transform:translateY(-1px)}
+.btn--g{background:var(--green);color:#fff}
+.btn--g:hover{background:var(--green-d);transform:translateY(-1px)}
+.btn--gh{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.btn--gh:hover{background:rgba(255,255,255,.14)}
+.btn--o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.btn--o:hover{box-shadow:inset 0 0 0 2px var(--ink)}
+.bg{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;cursor:pointer;flex:none}
+.bg i{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.bg i::before,.bg i::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.bg i::before{top:-6px}.bg i::after{top:6px}
+
+/* полоса всех страниц */
+.strip{background:var(--soft);border-bottom:1px solid var(--line)}
+.strip__in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:7px 0}
+.strip__in::-webkit-scrollbar{display:none}
+.strip a{flex:none;padding:7px 12px;border-radius:999px;font-size:13.5px;color:var(--ink2);white-space:nowrap;font-weight:600}
+.strip a:hover{background:#fff;color:var(--ink)}
+.strip a[aria-current]{background:var(--green);color:#fff}
+
+/* герой */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#10140F}
+.hero__ph{position:absolute;inset:0;z-index:-2}
+.hero__ph img{width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,17,13,.78),rgba(12,17,13,.6) 46%,rgba(12,17,13,.86))}
+.hero__in{max-width:920px;margin:0 auto;padding:clamp(44px,6vw,84px) clamp(16px,3.2vw,32px) clamp(38px,5vw,66px);text-align:center;color:#fff}
+.kick{display:inline-block;background:var(--green);color:#fff;font-weight:800;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;padding:9px 18px;border-radius:46% 10% 44% 8%/26% 34% 22% 30%;transform:rotate(-.5deg)}
+.hero h1{margin:16px 0 0;color:#fff;max-width:22ch;margin-inline:auto}
+.hero h1 mark{background:var(--yellow);color:var(--ink);padding:0 .1em;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero__lead{margin:16px auto 0;max-width:60ch;font-size:clamp(15.5px,1.6vw,18px);color:#E9EFE9}
+.hero__cta{margin:24px 0 0;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero__tel{margin:14px 0 0;font-size:15px;color:#DCE6DD}
+.hero__tel a{color:var(--yellow);font-weight:800;font-size:19px;letter-spacing:.01em}
+.chips{margin:26px 0 0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.chips a{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);font-size:13.5px;color:#F2F6F2;font-weight:600}
+.chips a:hover{background:rgba(255,255,255,.24)}
+
+/* страничный герой */
+.phero{background:linear-gradient(180deg,var(--soft),#fff);border-bottom:1px solid var(--line)}
+.phero .w{padding-top:clamp(26px,4vw,44px);padding-bottom:clamp(22px,3.4vw,38px)}
+.crumbs{font-size:13px;color:var(--ink2);margin-bottom:12px}
+.crumbs a{color:var(--green-d);font-weight:600}
+.phero h1{max-width:24ch}
+.phero__lead{margin-top:14px;max-width:66ch;color:var(--ink2);font-size:17px}
+.phero__cta{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap}
+
+/* секции */
+.sec{padding:clamp(38px,5vw,72px) 0}
+.sec--soft{background:var(--soft)}
+.sec__k{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--green-d);margin-bottom:10px}
+.sec__h{max-width:24ch}
+.sec__h--c{margin:0 auto;text-align:center}
+.sec__lead{margin-top:12px;max-width:62ch;color:var(--ink2)}
+.sec__lead--c{margin-inline:auto;text-align:center}
+.head{margin-bottom:clamp(20px,3vw,34px)}
+
+/* преимущества (иконки) */
+.ben{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ben__i{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:var(--green-l);color:var(--green-d);margin-bottom:12px}
+.ben__c{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.ben__c b{display:block;font-size:15.5px;margin-bottom:4px}
+.ben__c p{font-size:14px;color:var(--ink2)}
+.sec--soft .ben__c{background:#fff}
+
+/* три цветных панели */
+.pcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pcol{border-radius:var(--rl);overflow:hidden;color:#fff;display:flex;flex-direction:column}
+.pcol--g{background:var(--green)}
+.pcol--b{background:var(--blue)}
+.pcol--p{background:var(--purple)}
+.pcol__ph{aspect-ratio:4/3;overflow:hidden;background:#0d1310}
+.pcol__ph img{width:100%;height:100%;object-fit:cover}
+.pcol__b{padding:20px 20px 22px;display:flex;flex-direction:column;gap:9px;flex:1}
+.pcol__b h3{color:#fff;font-size:19px}
+.pcol__s{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:rgba(255,255,255,.82)}
+.pcol ul{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:14px}
+.pcol li{padding-left:20px;position:relative;color:rgba(255,255,255,.94)}
+.pcol li::before{content:"";position:absolute;left:0;top:7px;width:9px;height:9px;border-radius:2px;background:var(--yellow)}
+.pcol__tag{margin-top:auto;background:rgba(9,14,10,.28);border-radius:10px;padding:10px 12px;font-weight:800;font-size:13px;letter-spacing:.05em;text-transform:uppercase;text-align:center}
+.pcol__go{margin-top:12px;font-weight:800;font-size:14px;color:var(--yellow);display:inline-flex;align-items:center;gap:6px}
+.pcol:hover .pcol__go{text-decoration:underline}
+
+/* плитки дерева */
+.wtiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.wtile{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;background:#0d1310;display:block}
+.wtile img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.wtile:hover img{transform:scale(1.04)}
+.wtile b{position:absolute;left:10px;right:10px;bottom:10px;background:var(--ink);color:#fff;font-size:13.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:10px 12px;border-radius:44% 8% 40% 10%/20% 32% 18% 30%;text-align:center}
+
+/* подбор */
+.pick{background:var(--ink);color:#fff;border-radius:var(--rl);padding:clamp(20px,3vw,34px)}
+.pick__g{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(18px,3vw,32px);align-items:start}
+.pick__l{display:grid;gap:18px}
+.pick__st b{display:block;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#9FB0A3;margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:7px}
+.opts button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#E9EFE9;border-radius:999px;padding:8px 13px;font-size:13.5px;font-weight:600;cursor:pointer}
+.opts button:hover{background:rgba(255,255,255,.16)}
+.opts button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.pick__area{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pick__area input{width:120px;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.08);color:#fff;font-family:inherit;font-size:15px}
+.pick__area span{font-size:14px;color:#C9D6CB}
+.pick__res{background:#fff;color:var(--ink);border-radius:var(--r);padding:20px}
+.pick__res h3{font-size:19px;margin-bottom:6px}
+.pick__res .pk{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--green-d);font-weight:800;margin-bottom:8px}
+.pick__res ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:14.5px}
+.pick__res li{padding-left:22px;position:relative}
+.pick__res li::before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:800}
+.pick__note{margin-top:12px;font-size:13px;color:var(--ink2);border-top:1px solid var(--line);padding-top:10px}
+.pick__acts{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.pick__copy{padding:11px 16px;border-radius:10px;border:0;background:var(--green);color:#fff;font-weight:700;font-size:14px;cursor:pointer}
+.pick__copy:hover{background:var(--green-d)}
+.pick__out{margin-top:10px;width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-family:inherit;font-size:13.5px;color:var(--ink);resize:vertical;background:var(--soft)}
+.pick__msg{margin-top:10px;font-size:13px;color:var(--green-d);font-weight:700;min-height:18px}
+
+/* строки-списки */
+.rows{display:grid;gap:0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.row b{color:var(--green-d);font-size:14px;letter-spacing:.06em}
+.row h3{margin-bottom:5px}
+.row p{font-size:14.5px;color:var(--ink2)}
+
+/* шаги */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.step b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--yellow);color:var(--ink);font-size:15px;margin-bottom:12px}
+.step h3{font-size:16px;margin-bottom:6px}
+.step p{font-size:14px;color:var(--ink2)}
+
+/* доверие */
+.trust{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.trust div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;font-size:13.5px;font-weight:700;color:var(--ink)}
+.trust svg{display:block;margin:0 auto 8px;color:var(--green)}
+
+/* faq */
+.faq{display:grid;gap:10px;max-width:900px}
+.faq details{border:1px solid var(--line);border-radius:14px;background:#fff;padding:0 18px}
+.faq summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--green);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq p{padding:0 0 16px;color:var(--ink2);font-size:15px}
+
+/* CTA */
+.cta{background:var(--green);color:#fff;border-radius:var(--rl);padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}
+.cta h2{color:#fff;max-width:20ch}
+.cta p{margin-top:10px;color:#DCEDE1;max-width:46ch}
+.cta__r{display:grid;gap:10px;justify-items:start}
+.cta__p{font-size:clamp(21px,2.6vw,28px);font-weight:800;color:#fff}
+
+/* фото-блок */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(18px,3vw,36px);align-items:center}
+.split img{border-radius:var(--rl);width:100%;aspect-ratio:4/3;object-fit:cover}
+.split__l h2{margin-bottom:12px}
+.chk{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:9px}
+.chk li{padding-left:26px;position:relative;font-size:15px}
+.chk li::before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:800}
+
+/* подвал */
+.ft{background:var(--ink);color:#B9C4BC;padding:clamp(30px,4vw,52px) 0 90px;font-size:14px}
+.ft__g{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
+.ft b{color:#fff;display:block;margin-bottom:10px;font-size:15px}
+.ft a:hover{color:var(--yellow)}
+.ft__p{font-size:19px;font-weight:800;color:#fff}
+.ft__b{margin-top:26px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);font-size:12.5px;color:#8C9A90;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+/* мобильная полоса */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line)}
+.mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:12px 8px;border-radius:11px;font-weight:800;font-size:14px}
+.mbar a:nth-child(1){background:var(--green);color:#fff}
+.mbar a:nth-child(2){background:#7360F2;color:#fff}
+.mbar a:nth-child(3){background:#2AABEE;color:#fff}
+
+/* панель меню */
+.dr{position:fixed;inset:0;z-index:120;display:none}
+.dr[open]{display:block}
+.dr__b{position:absolute;inset:0;background:rgba(10,14,11,.5)}
+.dr__p{position:absolute;right:0;top:0;bottom:0;width:min(360px,88vw);background:#fff;padding:18px;overflow:auto;display:flex;flex-direction:column;gap:6px}
+.dr__p a{padding:12px 10px;border-radius:10px;font-weight:600}
+.dr__p a:hover{background:var(--soft)}
+.dr__x{margin-left:auto;background:none;border:0;font-size:26px;cursor:pointer;line-height:1;padding:6px 10px}
+body.lock{overflow:hidden}
+
+@media (max-width:1080px){
+  .ben{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .trust{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:980px){
+  .hd__p{display:none}
+  .hd__c .btn{display:none}
+  .bg{display:flex}
+  .pcols{grid-template-columns:1fr}
+  .wtiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pick__g{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .ft__g{grid-template-columns:1fr 1fr}
+  .mbar{display:flex}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .tb .w{min-height:36px;font-size:12px}
+  .ben{grid-template-columns:1fr}
+  .trust{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:1fr}
+  .ft__g{grid-template-columns:1fr}
+  .hero__cta .btn{width:100%}
+  .phero__cta .btn{width:100%}
+}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
-</head><body><div class="top"><div class="wrap top__in">
-<span>Минская область · г. Столбцы</span>
-<span><a href="tel:+375336374764">+375 (33) 637-47-64</a></span>
+<link rel="stylesheet" href="assets/css/site.v1.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<div class="tb"><div class="w"><div class="tb__l"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 10.4A6 6 0 016 13.4C6 9.4 12 3 12 3z"/><path d="M9.5 14a2.5 2.5 0 002.5 2.5"/></svg><b>Минская область и Минск</b></div><a href="tel:+375336374764">+375 (336) 374-764</a></div></div>
+<header class="hd"><div class="w">
+  <a class="lg" href="index.html" aria-label="Чистый дом — на главную">
+    <span class="lg__m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3l7 7-6 2-3-3z"/><path d="M11 9l-7 7 4 4 7-7"/></svg></span>
+    <span><b>Чистый дом</b><span>мойка · покраска · обработка дерева</span></span>
+  </a>
+  <div class="hd__c">
+    <div class="hd__p"><b>+375 (336) 374-764</b><span>звонок, Viber, Telegram</span></div>
+    <a class="btn btn--g" href="tel:+375336374764">Позвонить</a>
+    <button class="bg" type="button" aria-label="Меню" aria-expanded="false"><i></i></button>
+  </div>
+</div>
+<div class="strip"><div class="w"><div class="strip__in"><a href="index.html" aria-current="page">Главная</a><a href="moyka-krysh.html">Мойка крыш</a><a href="moyka-zaborov.html">Мойка заборов</a><a href="moyka-fasadov.html">Мойка фасадов</a><a href="pokraska.html">Покраска</a><a href="obrabotka-dereva.html">Обработка дерева</a><a href="process.html">Как работаем</a><a href="stoimost.html">Стоимость</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a></div></div></div>
+</header>
+<div class="dr"><div class="dr__b"></div><div class="dr__p" role="dialog" aria-modal="true" aria-label="Меню">
+<button class="dr__x" type="button" aria-label="Закрыть меню">&times;</button>
+<a href="index.html">Главная</a><a href="moyka-krysh.html">Мойка крыш</a><a href="moyka-zaborov.html">Мойка заборов</a><a href="moyka-fasadov.html">Мойка фасадов</a><a href="pokraska.html">Покраска</a><a href="obrabotka-dereva.html">Обработка дерева</a><a href="process.html">Как работаем</a><a href="stoimost.html">Стоимость</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a>
+<a class="btn btn--g" href="tel:+375336374764" style="margin-top:10px">+375 (336) 374-764</a>
 </div></div>
-<header class="hdr"><div class="wrap hdr__in">
-<a class="logo" href="index.html"><b>Кузнецов</b><span>мойка · покраска авто</span></a>
-<div class="hdr__right">
-<a class="tel" href="tel:+375336374764">+375 (33) 637-47-64<small>звонок или Viber</small></a>
-<button class="burger" id="burger" data-open aria-label="Открыть меню" aria-controls="drawer" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-</div></div></header>
-<div class="strip"><div class="wrap"><div class="strip__in"><a href="index.html" aria-current="page">Главная</a><a href="moyka.html">Мойка авто</a><a href="pokraska.html">Покраска</a><a href="process.html">Как работаем</a><a href="ceny.html">Стоимость</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a></div></div></div>
-<div class="drawer" id="drawer" data-drawer data-open="false" role="dialog" aria-modal="true" aria-label="Меню">
-<div class="drawer__in">
-<button class="drawer__close" data-close aria-label="Закрыть меню">×</button>
-<a href="index.html">Главная</a><a href="moyka.html">Мойка авто</a><a href="pokraska.html">Покраска</a><a href="process.html">Как работаем</a><a href="ceny.html">Стоимость</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a>
-<a class="btn btn--main" href="tel:+375336374764" style="margin-top:16px">+375 (33) 637-47-64</a>
-</div></div><section class="hero"><div class="wrap hero__in">
-<div>
-<span class="mono">Столбцы · Минская область</span>
-<h1>Мойка и покраска авто в Столбцах</h1>
-<p class="hero__lead">Моем кузов и красим после ремонта. Сначала смотрим машину и говорим, что и в каком объёме нужно, — без сюрпризов в конце.</p>
-<div class="hero__cta"><a class="btn btn--main" href="tel:+375336374764">Позвонить +375 (33) 637-47-64</a><a class="btn btn--ghost" href="kontakty.html">Как добраться</a></div>
-</div><div class="hero__ph"><img src="assets/img/wash.jpg" alt="Мойка авто: кузов в пене" width="1536" height="1024" fetchpriority="high"><span class="hero__tag">Столбцы и Столбцовский район</span></div></div></section>
-<section class="sec sec--white"><div class="wrap">
-<div class="sec__head js-in"><div><span class="mono">01 / услуги</span><h2>Две работы, которые делаем каждый день</h2></div>
-<p>Мойка и покраска — разные задачи, но обе требуют аккуратности и времени. Рассказываем, что входит в каждую.</p></div>
-<div class="g3">
-<div class="card js-in"><span class="card__n">01</span><h3>Мойка авто</h3>
-<p>Кузов, пороги, стёкла. Сбиваем грязь и песок, чтобы не тащить их тряпкой по краске.</p>
-<ul><li>кузов и низ дверей</li><li>стёкла и зеркала</li><li>сушка</li></ul>
-<div class="chips"><span class="chip">перед покраской</span><span class="chip">после зимы</span></div></div>
-<div class="card js-in"><span class="card__n">02</span><h3>Покраска авто</h3>
-<p>Красим элемент или несколько. Цвет подбираем под кузов, поверхность готовим перед нанесением.</p>
-<ul><li>подготовка поверхности</li><li>подбор цвета</li><li>покраска и сушка</li></ul>
-<div class="chips"><span class="chip">элемент</span><span class="chip">после ремонта</span></div></div>
-<div class="card js-in"><span class="card__n">03</span><h3>Мойка и покраска</h3>
-<p>Логичный порядок: сначала вымыть и посмотреть, что под грязью, потом красить.</p>
-<ul><li>одна запись на всё</li><li>сначала осмотр</li><li>потом работа</li></ul>
-<div class="chips"><span class="chip">удобно</span><span class="chip">по записи</span></div></div>
+<main id="main">
+<section class="hero">
+  <div class="hero__ph"><img src="assets/img/hero.jpg" alt="Мойка крыши мойкой высокого давления" loading="lazy" decoding="async"></div>
+  <div class="hero__in">
+    <span class="kick">Минская область и Минск</span>
+    <h1>Мойка крыш, заборов и фасадов — <mark>чисто и надолго</mark></h1>
+    <p class="hero__lead">Удаляем грязь, мох, плесень и налёт. Красим фасады, заборы и крыши. Обрабатываем бани, сауны, деревянные дома и террасы: защита от влаги, плесени и грибка.</p>
+    <div class="hero__cta">
+      <a class="btn btn--y" href="tel:+375336374764">Рассчитать по фото</a>
+      <a class="btn btn--gh" href="viber://chat?number=%2B375336374764">Написать в Viber</a>
+    </div>
+    <p class="hero__tel">Звоните: <a href="tel:+375336374764">+375 (336) 374-764</a></p>
+    <div class="chips">
+      <a href="moyka-krysh.html">Мойка крыш</a>
+      <a href="moyka-zaborov.html">Мойка заборов</a>
+      <a href="moyka-fasadov.html">Мойка фасадов</a>
+      <a href="pokraska.html">Покраска</a>
+      <a href="obrabotka-dereva.html">Обработка дерева</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec"><div class="w">
+  <div class="ben"><div class="ben__c"><div class="ben__i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><b>Защита от влаги, плесени и грибка</b><p>Обрабатываем дерево составами, которые защищают его от влаги, плесени и грибка.</p></div><div class="ben__c"><div class="ben__i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13 14-13 0 9-5 14-14 13z"/><path d="M9 15c2-3 4.5-5 8-6.5"/></svg></div><b>Продлеваем срок службы древесины</b><p>Деревянные поверхности служат дольше, если вовремя почистить и защитить их составом.</p></div><div class="ben__c"><div class="ben__i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 10.4A6 6 0 016 13.4C6 9.4 12 3 12 3z"/><path d="M9.5 14a2.5 2.5 0 002.5 2.5"/></svg></div><b>Безопасные и качественные составы</b><p>Работаем составами, безопасными для поверхностей и людей.</p></div><div class="ben__c"><div class="ben__i"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21V9l4-6c1.5 0 2.5 1 2.5 2.5V10H19a2 2 0 012 2.4l-1.3 6A2 2 0 0117.7 20H7z"/><path d="M3 21h4V9H3z"/></svg></div><b>Опыт, аккуратность, гарантия результата</b><p>Работаем аккуратно, не пачкаем стены, пол и растения. За результат отвечаем.</p></div></div>
+</div></section>
+
+<section class="sec sec--soft"><div class="w">
+  <div class="head">
+    <div class="sec__k">Что делаем</div>
+    <h2 class="sec__h">Три поверхности — один результат</h2>
+    <p class="sec__lead">Забор, крыша и фасад — то, что видно первым. Моем их профессиональным оборудованием и, если нужно, обновляем краской.</p>
+  </div>
+  <div class="pcols"><a class="pcol pcol--g" href="moyka-zaborov.html">
+  <div class="pcol__ph"><img src="assets/img/zabor.jpg" alt="Мойка заборов" loading="lazy" decoding="async"></div>
+  <div class="pcol__b">
+    <h3>Мойка заборов</h3>
+    <div class="pcol__s">Чистый забор — ухоженный участок!</div>
+    <ul><li>Удаляем грязь, мох, плесень и налёт</li><li>Профессиональное оборудование</li><li>Быстро и качественно</li></ul>
+    <div class="pcol__tag">Чисто и надолго!</div>
+    <span class="pcol__go">Подробнее →</span>
+  </div>
+</a><a class="pcol pcol--b" href="moyka-krysh.html">
+  <div class="pcol__ph"><img src="assets/img/hero.jpg" alt="Мойка крыш" loading="lazy" decoding="async"></div>
+  <div class="pcol__b">
+    <h3>Мойка крыш</h3>
+    <div class="pcol__s">Чистая крыша — долгий срок службы!</div>
+    <ul><li>Удаляем мох, грязь, плесень и налёт</li><li>Не повреждаем покрытие</li><li>Быстро, безопасно, с гарантией</li></ul>
+    <div class="pcol__tag">Защита вашего дома!</div>
+    <span class="pcol__go">Подробнее →</span>
+  </div>
+</a><a class="pcol pcol--p" href="moyka-fasadov.html">
+  <div class="pcol__ph"><img src="assets/img/fasad.jpg" alt="Мойка фасадов" loading="lazy" decoding="async"></div>
+  <div class="pcol__b">
+    <h3>Мойка фасадов</h3>
+    <div class="pcol__s">Чистый фасад — красивый дом!</div>
+    <ul><li>Удаляем грязь, мох и налёт</li><li>Покраска фасадов, заборов, крыш</li><li>Аккуратно и в срок</li></ul>
+    <div class="pcol__tag">Обнови свой дом!</div>
+    <span class="pcol__go">Подробнее →</span>
+  </div>
+</a></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="head">
+    <div class="sec__k">Обработка дерева</div>
+    <h2 class="sec__h">Бани, сауны, дома и террасы</h2>
+    <p class="sec__lead">Дерево боится влаги и грибка. Обрабатываем поверхности защитными составами — древесина служит дольше и не сереет.</p>
+  </div>
+  <div class="wtiles"><a class="wtile" href="obrabotka-dereva.html"><img src="assets/img/banya.jpg" alt="Бани" loading="lazy" decoding="async"><b>Бани</b></a><a class="wtile" href="obrabotka-dereva.html"><img src="assets/img/sauna.jpg" alt="Сауны" loading="lazy" decoding="async"><b>Сауны</b></a><a class="wtile" href="obrabotka-dereva.html"><img src="assets/img/dom.jpg" alt="Деревянные дома" loading="lazy" decoding="async"><b>Деревянные дома</b></a><a class="wtile" href="obrabotka-dereva.html"><img src="assets/img/terrasa.jpg" alt="Террасы" loading="lazy" decoding="async"><b>Террасы</b></a></div>
+  <div style="margin-top:18px"><a class="btn btn--g" href="obrabotka-dereva.html">Подробнее об обработке дерева</a></div>
+</div></section>
+
+<section class="sec sec--soft" id="pick-sec"><div class="w">
+  <div class="head">
+    <div class="sec__k">Подбор</div>
+    <h2 class="sec__h">Что нужно вашей поверхности</h2>
+    <p class="sec__lead">Выберите поверхность и проблему — покажем, какая услуга подойдёт, и соберём текст заявки.</p>
+  </div>
+  <div class="pick" id="pick">
+    <div class="pick__g">
+      <div class="pick__l">
+        <div class="pick__st"><b>1. Поверхность</b>
+          <div class="opts" data-grp="s"><button type="button" data-v="roof" aria-pressed="true">Крыша</button><button type="button" data-v="zabor" aria-pressed="false">Забор</button><button type="button" data-v="fasad" aria-pressed="false">Фасад</button><button type="button" data-v="dom" aria-pressed="false">Деревянный дом</button><button type="button" data-v="terrasa" aria-pressed="false">Терраса</button><button type="button" data-v="banya" aria-pressed="false">Баня или сауна</button></div>
+        </div>
+        <div class="pick__st"><b>2. Что не так</b>
+          <div class="opts" data-grp="p"><button type="button" data-v="moss" aria-pressed="true">Мох и налёт</button><button type="button" data-v="plesen" aria-pressed="false">Плесень и грибок</button><button type="button" data-v="seroe" aria-pressed="false">Посерело и выгорело</button><button type="button" data-v="kraska" aria-pressed="false">Старая краска</button><button type="button" data-v="obnovit" aria-pressed="false">Просто обновить</button></div>
+        </div>
+        <div class="pick__st"><b>3. Площадь, м²</b>
+          <div class="pick__area"><input id="p-a" type="number" min="0" step="5" value="60" inputmode="numeric" aria-label="Площадь в квадратных метрах"><span>примерно, для расчёта</span></div>
+        </div>
+      </div>
+      <div class="pick__res">
+        <div class="pk" id="p-k">Мойка</div>
+        <h3 id="p-t">Мойка крыши с обработкой от мха</h3>
+        <ul id="p-l"></ul>
+        <p class="pick__note" id="p-n"></p>
+        <div class="pick__acts">
+          <button class="pick__copy" id="p-copy" type="button">Скопировать заявку</button>
+          <a class="btn btn--o" href="tel:+375336374764">Позвонить</a>
+        </div>
+        <textarea class="pick__out" id="p-out" rows="3" readonly hidden aria-label="Текст заявки"></textarea>
+        <div class="pick__msg" id="p-msg"></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+
+<section class="sec sec--soft"><div class="w">
+  <div class="head">
+    <div class="sec__k">Почему нам доверяют</div>
+    <h2 class="sec__h">Работаем так, чтобы вас не пришлось переделывать</h2>
+  </div>
+  <div class="trust"><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.5 9.7l5.9-.8z"/></svg><span>Профессиональный подход</span></div><div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21V9l4-6c1.5 0 2.5 1 2.5 2.5V10H19a2 2 0 012 2.4l-1.3 6A2 2 0 0117.7 20H7z"/><path d="M3 21h4V9H3z"/></svg><span>Качество гарантируем</span></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l4-4 4 4-4 4z"/><path d="M13 12l4-4 4 4-4 4z"/></svg><span>Доверие клиентов</span></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span>Чистота, которой можно доверять</span></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>Работаем быстро и аккуратно</span></div></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="head"><div class="sec__k">Вопросы</div><h2 class="sec__h">Коротко о главном</h2></div>
+  <div class="faq"><details open><summary>Моете ли вы крышу без повреждения покрытия?</summary><p>Да. Моем аккуратно и подбираем напор под покрытие, чтобы не повредить его.</p></details><details><summary>Работаете только по Минску?</summary><p>Нет, работаем по Минской области и Минску.</p></details><details><summary>Сколько стоит мойка?</summary><p>Стоимость зависит от площади, загрязнения, доступа и того, нужна ли покраска. Скажем по фото или после осмотра — прайса с фиксированными цифрами нет.</p></details><details><summary>Что нужно, чтобы посчитать?</summary><p>Фото поверхности и примерная площадь. Пришлите в Viber или Telegram — ответим по возможностям и срокам.</p></details></div>
+</div></section>
+
+<section class="sec"><div class="w"><div class="cta">
+  <div><h2>Посчитаем по фото объекта</h2><p>Пришлите фото крыши, забора, фасада или деревянной поверхности — скажем, что нужно: только мойка, мойка с покраской или обработка защитным составом.</p></div>
+  <div class="cta__r">
+    <a class="btn btn--y" href="tel:+375336374764">Позвонить</a>
+    <a class="btn btn--gh" href="viber://chat?number=%2B375336374764">Написать в Viber</a>
+    <span class="cta__p">+375 (336) 374-764</span>
+  </div>
 </div></div></section>
 
-<section class="sec"><div class="wrap">
-<div class="sec__head js-in"><div><span class="mono">02 / порядок</span><h2>Как проходит работа</h2></div>
-<p>Пять шагов. На каждом понятно, что происходит и что нужно от вас.</p></div>
-<div class="steps">
-<div class="step js-in"><b>01</b><h4>Звонок</h4><p>Говорим по телефону: марка, что нужно, когда удобно.</p></div>
-<div class="step js-in"><b>02</b><h4>Осмотр</h4><p>Смотрим машину и называем объём работ.</p></div>
-<div class="step js-in"><b>03</b><h4>Мойка</h4><p>Моем кузов, чтобы работать по чистой поверхности.</p></div>
-<div class="step js-in"><b>04</b><h4>Покраска</h4><p>Готовим элемент, подбираем цвет, красим, сушим.</p></div>
-<div class="step js-in"><b>05</b><h4>Сдача</h4><p>Показываем результат и говорим, как ухаживать первые дни.</p></div>
+</main>
+<footer class="ft"><div class="w">
+  <div class="ft__g">
+    <div>
+      <b>Чистый дом</b>
+      <div>мойка · покраска · обработка дерева</div>
+      <p style="margin-top:12px">Мойка крыш, заборов и фасадов, покраска и обработка дерева. Работаем по Минской области и Минску.</p>
+      <p class="ft__p" style="margin-top:14px"><a href="tel:+375336374764">+375 (336) 374-764</a></p>
+    </div>
+    <div>
+      <b>Услуги</b>
+      <div><a href="moyka-krysh.html">Мойка крыш</a></div>
+      <div><a href="moyka-zaborov.html">Мойка заборов</a></div>
+      <div><a href="moyka-fasadov.html">Мойка фасадов</a></div>
+      <div><a href="pokraska.html">Покраска</a></div>
+      <div><a href="obrabotka-dereva.html">Обработка дерева</a></div>
+    </div>
+    <div>
+      <b>Информация</b>
+      <div><a href="process.html">Как работаем</a></div>
+      <div><a href="stoimost.html">Стоимость</a></div>
+      <div><a href="voprosy.html">Вопросы</a></div>
+      <div><a href="kontakty.html">Контакты</a></div>
+      <div><a href="politika.html">Политика</a></div>
+    </div>
+  </div>
+  <div class="ft__b"><span>© 2026 Чистый дом · Минская область и Минск</span><span>Информация на сайте не является публичной офертой.</span></div>
+</div></footer>
+<div class="mbar">
+  <a href="tel:+375336374764">Позвонить</a>
+  <a href="viber://chat?number=%2B375336374764">Viber</a>
+  <a href="https://t.me/">Telegram</a>
 </div>
-<p style="margin-top:26px"><a class="btn btn--ghost" href="process.html">Подробнее о каждом шаге</a></p>
-</div></section>
-
-<section class="sec sec--white" id="calc"><div class="wrap">
-<div class="sec__head js-in"><div><span class="mono">03 / заявка</span><h2>Соберите заявку за минуту</h2></div>
-<p>Отметьте, что нужно, — получите готовый текст. Его можно скопировать и отправить в Viber или Telegram, а можно просто позвонить.</p></div>
-<form class="calc js-in" data-calc>
-<div>
-<fieldset><legend>Тип авто</legend><div class="opts">
-<label class="opt"><input type="radio" name="car" value="Седан" checked><span>Седан</span></label>
-<label class="opt"><input type="radio" name="car" value="Хэтчбек"><span>Хэтчбек</span></label>
-<label class="opt"><input type="radio" name="car" value="Универсал"><span>Универсал</span></label>
-<label class="opt"><input type="radio" name="car" value="Кроссовер"><span>Кроссовер</span></label>
-<label class="opt"><input type="radio" name="car" value="Микроавтобус"><span>Микроавтобус</span></label>
-</div></fieldset>
-<fieldset><legend>Что нужно</legend><div class="opts">
-<label class="opt"><input type="radio" name="wash" value="Мойка кузова" checked><span>Мойка</span></label>
-<label class="opt"><input type="radio" name="wash" value="Покраска элемента"><span>Покраска</span></label>
-<label class="opt"><input type="radio" name="wash" value="Мойка и покраска"><span>И то, и другое</span></label>
-</div></fieldset>
-<fieldset><legend>Объём покраски</legend><div class="opts">
-<label class="opt"><input type="radio" name="paint" value="Один элемент" checked><span>Один элемент</span></label>
-<label class="opt"><input type="radio" name="paint" value="2–3 элемента"><span>2–3 элемента</span></label>
-<label class="opt"><input type="radio" name="paint" value="Полностью"><span>Полностью</span></label>
-</div></fieldset>
-<fieldset><legend>Когда удобно</legend><div class="opts">
-<label class="opt"><input type="radio" name="when" value="Сегодня" checked><span>Сегодня</span></label>
-<label class="opt"><input type="radio" name="when" value="Завтра"><span>Завтра</span></label>
-<label class="opt"><input type="radio" name="when" value="На этой неделе"><span>На неделе</span></label>
-</div></fieldset>
-</div>
-<div class="calc__out">
-<h3 data-out-sum>Выберите, что нужно</h3>
-<ul class="calc__list" data-out-list></ul>
-<div class="calc__txt" data-out-txt></div>
-<div class="calc__acts">
-<button type="button" class="btn btn--main" data-copy>Скопировать текст</button>
-<a class="btn btn--ghost" href="tel:+375336374764">Позвонить</a>
-</div>
-<span class="mono" data-hint></span>
-</div>
-</form>
-</div></section>
-
-<section class="sec"><div class="wrap">
-<div class="sec__head js-in"><div><span class="mono">04 / фото</span><h2>Как это выглядит</h2></div>
-<p>Мойка и покраска — работа, которую видно сразу. Показываем два кадра: процесс и результат.</p></div>
-<div class="shots js-in">
-<figure><img src="assets/img/paint.jpg" alt="Покраска элемента авто" loading="lazy"><figcaption>Покраска элемента</figcaption></figure>
-<figure><img src="assets/img/shine.jpg" alt="Авто после мойки" loading="lazy"><figcaption>После мойки</figcaption></figure>
-</div></div></section>
-
-<section class="sec sec--white"><div class="wrap">
-<div class="sec__head js-in"><div><span class="mono">05 / подход</span><h2>Почему к нам едут в Столбцы</h2></div>
-<p>Небольшой город — короткие расстояния и разговор без посредников: вы общаетесь с тем, кто делает.</p></div>
-<div class="g3">
-<div class="card js-in"><span class="card__n">01</span><h3>Без спешки</h3><p>Мойка и покраска не любят гонки. Делаем по очереди и не берём больше, чем успеваем.</p></div>
-<div class="card js-in"><span class="card__n">02</span><h3>Сначала осмотр</h3><p>Прежде чем называть объём, смотрим машину. Так цена не меняется на середине работы.</p></div>
-<div class="card js-in"><span class="card__n">03</span><h3>Рядом</h3><p>Столбцы и район: удобно приехать, оставить машину и вернуться за результатом.</p></div>
-</div>
-<p style="margin-top:26px"><a class="btn btn--ghost" href="kontakty.html">Контакты и запись</a></p>
-</div></section>
-
-<section class="sec"><div class="wrap">
-<div class="sec__head js-in"><div><span class="mono">06 / вопросы</span><h2>Коротко о главном</h2></div>
-<p>Если ответа нет — позвоните, объясним по вашей машине.</p></div>
-<div class="faq">
-<details class="js-in"><summary>Нужно ли записываться заранее?</summary><p>Лучше позвонить: скажем, когда удобнее приехать, чтобы не ждать в очереди.</p></details>
-<details class="js-in"><summary>Можно ли только вымыть машину, без покраски?</summary><p>Да, мойка — отдельная услуга. Покраска не обязательна.</p></details>
-<details class="js-in"><summary>Покрасите один элемент?</summary><p>Да, красим и один элемент, и несколько. На осмотре скажем, что получится сделать с вашим случаем.</p></details>
-<details class="js-in"><summary>Сколько это займёт времени?</summary><p>Зависит от объёма: мойка — быстро, покраска — дольше, потому что нужна подготовка и сушка. Точнее скажем по телефону.</p></details>
-</div>
-<p style="margin-top:26px"><a class="btn btn--ghost" href="voprosy.html">Все вопросы</a></p>
-</div></section>
-
-<section class="sec"><div class="wrap"><div class="cta js-in">
-<div><h2>Приезжайте — посмотрим и скажем точно</h2><p>Столбцы, Минская область. Звоните или напишите в Viber, договоримся о времени.</p></div>
-<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn--aqua" href="tel:+375336374764">+375 (33) 637-47-64</a><a class="btn btn--ghost" href="viber://chat?number=%2B375336374764">Viber</a></div>
-</div></div></section>
-<footer class="foot"><div class="wrap">
-<div class="foot__grid">
-<div>
-<a class="logo" href="index.html"><b>Кузнецов</b><span>мойка · покраска авто</span></a>
-<p style="margin-top:14px;color:#9E9AB8;font-size:15px;max-width:36ch">ИП Кузнецов Валерий Александрович. Минская область, г. Столбцы. Мойка и покраска авто.</p>
-<div class="foot__bot">© <span id="yr">2026</span> · ИП Кузнецов Валерий Александрович</div>
-</div>
-<div><h4>Страницы</h4><a href="index.html">Главная</a><a href="moyka.html">Мойка авто</a><a href="pokraska.html">Покраска</a><a href="process.html">Как работаем</a><a href="ceny.html">Стоимость</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a></div>
-<div><h4>Связь</h4>
-<a href="tel:+375336374764">+375 (33) 637-47-64</a>
-<a href="viber://chat?number=%2B375336374764">Viber</a>
-<a href="https://t.me/">Telegram</a>
-</div>
-</div></div></footer>
-<nav class="bar" aria-label="Быстрая связь">
-<a href="tel:+375336374764"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Позвонить</a>
-<a href="viber://chat?number=%2B375336374764"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Viber</a>
-<a href="https://t.me/"><svg viewBox="0 0 24 24"><path d="M21 4 3 11l5 2 2 6 3-4 5 3z"/></svg>Telegram</a>
-</nav>
-<script src="assets/js/main.js"></script>
-</body></html>
+<script src="assets/js/main.v1.js" defer></script>
+</body>
+</html>

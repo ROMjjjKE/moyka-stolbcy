@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /politika.html
-Sitemap: https://moyka-stolbcy.by/sitemap.xml
+Sitemap: https://romjjjke.github.io/moyka-stolbcy/sitemap.xml

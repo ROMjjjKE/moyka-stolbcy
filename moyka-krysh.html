@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мойка крыш — Чистый дом</title>
+<meta name="description" content="Моем кровлю от грязи, мха, плесени и налёта. Покрытие не повреждаем. Если нужно — красим крышу.">
+<style>
+:root{
+  --paper:#FFFFFF; --soft:#F4F7F3; --line:#E3E7E1;
+  --ink:#161A17; --ink2:#5A635C;
+  --green:#217346; --green-l:#E7F2EA; --green-d:#17532F;
+  --blue:#1B6FC4; --blue-l:#E6F0FA; --blue-d:#12508F;
+  --purple:#6B2C91; --purple-l:#F2E9F8; --purple-d:#4E1F6B;
+  --yellow:#FFD84D; --yellow-d:#F0C21F;
+  --r:16px; --rl:22px;
+  --f:'Commissioner','Segoe UI',system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f);font-size:16.5px;line-height:1.6;color:var(--ink);background:var(--paper)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+h1,h2,h3{margin:0;line-height:1.04;letter-spacing:-.02em;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(27px,4.4vw,60px)}
+h2{font-size:clamp(23px,3.2vw,40px)}
+h3{font-size:clamp(18px,2vw,22px);letter-spacing:-.01em}
+p{margin:0}
+.w{max-width:1200px;margin:0 auto;padding:0 clamp(16px,3.2vw,32px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:12px;top:12px}
+
+/* верхняя полоса */
+.tb{background:var(--ink);color:#C9D1CB;font-size:13px}
+.tb .w{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:40px}
+.tb__l{display:flex;align-items:center;gap:8px}
+.tb b{color:#fff;font-weight:600}
+.tb a{color:var(--yellow);font-weight:700;white-space:nowrap}
+
+/* шапка */
+.hd{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.hd .w{display:flex;align-items:center;gap:16px;min-height:70px}
+.lg{display:flex;align-items:center;gap:11px;flex:none;min-width:0}
+.lg__m{width:40px;height:40px;border-radius:11px;background:var(--green);color:#fff;display:grid;place-items:center;flex:none}
+.lg b{display:block;font-size:17px;line-height:1.15;letter-spacing:-.01em}
+.lg span{display:block;font-size:11.5px;color:var(--ink2);letter-spacing:.06em;text-transform:uppercase}
+.hd__c{margin-left:auto;display:flex;align-items:center;gap:12px}
+.hd__p{display:flex;flex-direction:column;align-items:flex-end;line-height:1.2}
+.hd__p b{font-size:16.5px}
+.hd__p span{font-size:11.5px;color:var(--ink2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn--y{background:var(--yellow);color:var(--ink)}
+.btn--y:hover{background:var(--yellow-d);transform:translateY(-1px)}
+.btn--g{background:var(--green);color:#fff}
+.btn--g:hover{background:var(--green-d);transform:translateY(-1px)}
+.btn--gh{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.btn--gh:hover{background:rgba(255,255,255,.14)}
+.btn--o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.btn--o:hover{box-shadow:inset 0 0 0 2px var(--ink)}
+.bg{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;cursor:pointer;flex:none}
+.bg i{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.bg i::before,.bg i::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.bg i::before{top:-6px}.bg i::after{top:6px}
+
+/* полоса всех страниц */
+.strip{background:var(--soft);border-bottom:1px solid var(--line)}
+.strip__in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:7px 0}
+.strip__in::-webkit-scrollbar{display:none}
+.strip a{flex:none;padding:7px 12px;border-radius:999px;font-size:13.5px;color:var(--ink2);white-space:nowrap;font-weight:600}
+.strip a:hover{background:#fff;color:var(--ink)}
+.strip a[aria-current]{background:var(--green);color:#fff}
+
+/* герой */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#10140F}
+.hero__ph{position:absolute;inset:0;z-index:-2}
+.hero__ph img{width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,17,13,.78),rgba(12,17,13,.6) 46%,rgba(12,17,13,.86))}
+.hero__in{max-width:920px;margin:0 auto;padding:clamp(44px,6vw,84px) clamp(16px,3.2vw,32px) clamp(38px,5vw,66px);text-align:center;color:#fff}
+.kick{display:inline-block;background:var(--green);color:#fff;font-weight:800;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;padding:9px 18px;border-radius:46% 10% 44% 8%/26% 34% 22% 30%;transform:rotate(-.5deg)}
+.hero h1{margin:16px 0 0;color:#fff;max-width:22ch;margin-inline:auto}
+.hero h1 mark{background:var(--yellow);color:var(--ink);padding:0 .1em;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero__lead{margin:16px auto 0;max-width:60ch;font-size:clamp(15.5px,1.6vw,18px);color:#E9EFE9}
+.hero__cta{margin:24px 0 0;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero__tel{margin:14px 0 0;font-size:15px;color:#DCE6DD}
+.hero__tel a{color:var(--yellow);font-weight:800;font-size:19px;letter-spacing:.01em}
+.chips{margin:26px 0 0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.chips a{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);font-size:13.5px;color:#F2F6F2;font-weight:600}
+.chips a:hover{background:rgba(255,255,255,.24)}
+
+/* страничный герой */
+.phero{background:linear-gradient(180deg,var(--soft),#fff);border-bottom:1px solid var(--line)}
+.phero .w{padding-top:clamp(26px,4vw,44px);padding-bottom:clamp(22px,3.4vw,38px)}
+.crumbs{font-size:13px;color:var(--ink2);margin-bottom:12px}
+.crumbs a{color:var(--green-d);font-weight:600}
+.phero h1{max-width:24ch}
+.phero__lead{margin-top:14px;max-width:66ch;color:var(--ink2);font-size:17px}
+.phero__cta{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap}
+
+/* секции */
+.sec{padding:clamp(38px,5vw,72px) 0}
+.sec--soft{background:var(--soft)}
+.sec__k{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--green-d);margin-bottom:10px}
+.sec__h{max-width:24ch}
+.sec__h--c{margin:0 auto;text-align:center}
+.sec__lead{margin-top:12px;max-width:62ch;color:var(--ink2)}
+.sec__lead--c{margin-inline:auto;text-align:center}
+.head{margin-bottom:clamp(20px,3vw,34px)}
+
+/* преимущества (иконки) */
+.ben{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ben__i{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:var(--green-l);color:var(--green-d);margin-bottom:12px}
+.ben__c{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.ben__c b{display:block;font-size:15.5px;margin-bottom:4px}
+.ben__c p{font-size:14px;color:var(--ink2)}
+.sec--soft .ben__c{background:#fff}
+
+/* три цветных панели */
+.pcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pcol{border-radius:var(--rl);overflow:hidden;color:#fff;display:flex;flex-direction:column}
+.pcol--g{background:var(--green)}
+.pcol--b{background:var(--blue)}
+.pcol--p{background:var(--purple)}
+.pcol__ph{aspect-ratio:4/3;overflow:hidden;background:#0d1310}
+.pcol__ph img{width:100%;height:100%;object-fit:cover}
+.pcol__b{padding:20px 20px 22px;display:flex;flex-direction:column;gap:9px;flex:1}
+.pcol__b h3{color:#fff;font-size:19px}
+.pcol__s{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:rgba(255,255,255,.82)}
+.pcol ul{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:14px}
+.pcol li{padding-left:20px;position:relative;color:rgba(255,255,255,.94)}
+.pcol li::before{content:"";position:absolute;left:0;top:7px;width:9px;height:9px;border-radius:2px;background:var(--yellow)}
+.pcol__tag{margin-top:auto;background:rgba(9,14,10,.28);border-radius:10px;padding:10px 12px;font-weight:800;font-size:13px;letter-spacing:.05em;text-transform:uppercase;text-align:center}
+.pcol__go{margin-top:12px;font-weight:800;font-size:14px;color:var(--yellow);display:inline-flex;align-items:center;gap:6px}
+.pcol:hover .pcol__go{text-decoration:underline}
+
+/* плитки дерева */
+.wtiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.wtile{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;background:#0d1310;display:block}
+.wtile img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.wtile:hover img{transform:scale(1.04)}
+.wtile b{position:absolute;left:10px;right:10px;bottom:10px;background:var(--ink);color:#fff;font-size:13.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:10px 12px;border-radius:44% 8% 40% 10%/20% 32% 18% 30%;text-align:center}
+
+/* подбор */
+.pick{background:var(--ink);color:#fff;border-radius:var(--rl);padding:clamp(20px,3vw,34px)}
+.pick__g{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(18px,3vw,32px);align-items:start}
+.pick__l{display:grid;gap:18px}
+.pick__st b{display:block;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#9FB0A3;margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:7px}
+.opts button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#E9EFE9;border-radius:999px;padding:8px 13px;font-size:13.5px;font-weight:600;cursor:pointer}
+.opts button:hover{background:rgba(255,255,255,.16)}
+.opts button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.pick__area{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pick__area input{width:120px;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.08);color:#fff;font-family:inherit;font-size:15px}
+.pick__area span{font-size:14px;color:#C9D6CB}
+.pick__res{background:#fff;color:var(--ink);border-radius:var(--r);padding:20px}
+.pick__res h3{font-size:19px;margin-bottom:6px}
+.pick__res .pk{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--green-d);font-weight:800;margin-bottom:8px}
+.pick__res ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:14.5px}
+.pick__res li{padding-left:22px;position:relative}
+.pick__res li::before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:800}
+.pick__note{margin-top:12px;font-size:13px;color:var(--ink2);border-top:1px solid var(--line);padding-top:10px}
+.pick__acts{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.pick__copy{padding:11px 16px;border-radius:10px;border:0;background:var(--green);color:#fff;font-weight:700;font-size:14px;cursor:pointer}
+.pick__copy:hover{background:var(--green-d)}
+.pick__out{margin-top:10px;width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-family:inherit;font-size:13.5px;color:var(--ink);resize:vertical;background:var(--soft)}
+.pick__msg{margin-top:10px;font-size:13px;color:var(--green-d);font-weight:700;min-height:18px}
+
+/* строки-списки */
+.rows{display:grid;gap:0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.row b{color:var(--green-d);font-size:14px;letter-spacing:.06em}
+.row h3{margin-bottom:5px}
+.row p{font-size:14.5px;color:var(--ink2)}
+
+/* шаги */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.step b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--yellow);color:var(--ink);font-size:15px;margin-bottom:12px}
+.step h3{font-size:16px;margin-bottom:6px}
+.step p{font-size:14px;color:var(--ink2)}
+
+/* доверие */
+.trust{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.trust div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;font-size:13.5px;font-weight:700;color:var(--ink)}
+.trust svg{display:block;margin:0 auto 8px;color:var(--green)}
+
+/* faq */
+.faq{display:grid;gap:10px;max-width:900px}
+.faq details{border:1px solid var(--line);border-radius:14px;background:#fff;padding:0 18px}
+.faq summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--green);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq p{padding:0 0 16px;color:var(--ink2);font-size:15px}
+
+/* CTA */
+.cta{background:var(--green);color:#fff;border-radius:var(--rl);padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}
+.cta h2{color:#fff;max-width:20ch}
+.cta p{margin-top:10px;color:#DCEDE1;max-width:46ch}
+.cta__r{display:grid;gap:10px;justify-items:start}
+.cta__p{font-size:clamp(21px,2.6vw,28px);font-weight:800;color:#fff}
+
+/* фото-блок */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(18px,3vw,36px);align-items:center}
+.split img{border-radius:var(--rl);width:100%;aspect-ratio:4/3;object-fit:cover}
+.split__l h2{margin-bottom:12px}
+.chk{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:9px}
+.chk li{padding-left:26px;position:relative;font-size:15px}
+.chk li::before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:800}
+
+/* подвал */
+.ft{background:var(--ink);color:#B9C4BC;padding:clamp(30px,4vw,52px) 0 90px;font-size:14px}
+.ft__g{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
+.ft b{color:#fff;display:block;margin-bottom:10px;font-size:15px}
+.ft a:hover{color:var(--yellow)}
+.ft__p{font-size:19px;font-weight:800;color:#fff}
+.ft__b{margin-top:26px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);font-size:12.5px;color:#8C9A90;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+/* мобильная полоса */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line)}
+.mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:12px 8px;border-radius:11px;font-weight:800;font-size:14px}
+.mbar a:nth-child(1){background:var(--green);color:#fff}
+.mbar a:nth-child(2){background:#7360F2;color:#fff}
+.mbar a:nth-child(3){background:#2AABEE;color:#fff}
+
+/* панель меню */
+.dr{position:fixed;inset:0;z-index:120;display:none}
+.dr[open]{display:block}
+.dr__b{position:absolute;inset:0;background:rgba(10,14,11,.5)}
+.dr__p{position:absolute;right:0;top:0;bottom:0;width:min(360px,88vw);background:#fff;padding:18px;overflow:auto;display:flex;flex-direction:column;gap:6px}
+.dr__p a{padding:12px 10px;border-radius:10px;font-weight:600}
+.dr__p a:hover{background:var(--soft)}
+.dr__x{margin-left:auto;background:none;border:0;font-size:26px;cursor:pointer;line-height:1;padding:6px 10px}
+body.lock{overflow:hidden}
+
+@media (max-width:1080px){
+  .ben{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .trust{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:980px){
+  .hd__p{display:none}
+  .hd__c .btn{display:none}
+  .bg{display:flex}
+  .pcols{grid-template-columns:1fr}
+  .wtiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pick__g{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .ft__g{grid-template-columns:1fr 1fr}
+  .mbar{display:flex}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .tb .w{min-height:36px;font-size:12px}
+  .ben{grid-template-columns:1fr}
+  .trust{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:1fr}
+  .ft__g{grid-template-columns:1fr}
+  .hero__cta .btn{width:100%}
+  .phero__cta .btn{width:100%}
+}
+</style>
+<link rel="stylesheet" href="assets/css/site.v1.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<div class="tb"><div class="w"><div class="tb__l"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 10.4A6 6 0 016 13.4C6 9.4 12 3 12 3z"/><path d="M9.5 14a2.5 2.5 0 002.5 2.5"/></svg><b>Минская область и Минск</b></div><a href="tel:+375336374764">+375 (336) 374-764</a></div></div>
+<header class="hd"><div class="w">
+  <a class="lg" href="index.html" aria-label="Чистый дом — на главную">
+    <span class="lg__m"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3l7 7-6 2-3-3z"/><path d="M11 9l-7 7 4 4 7-7"/></svg></span>
+    <span><b>Чистый дом</b><span>мойка · покраска · обработка дерева</span></span>
+  </a>
+  <div class="hd__c">
+    <div class="hd__p"><b>+375 (336) 374-764</b><span>звонок, Viber, Telegram</span></div>
+    <a class="btn btn--g" href="tel:+375336374764">Позвонить</a>
+    <button class="bg" type="button" aria-label="Меню" aria-expanded="false"><i></i></button>
+  </div>
+</div>
+<div class="strip"><div class="w"><div class="strip__in"><a href="index.html">Главная</a><a href="moyka-krysh.html" aria-current="page">Мойка крыш</a><a href="moyka-zaborov.html">Мойка заборов</a><a href="moyka-fasadov.html">Мойка фасадов</a><a href="pokraska.html">Покраска</a><a href="obrabotka-dereva.html">Обработка дерева</a><a href="process.html">Как работаем</a><a href="stoimost.html">Стоимость</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a></div></div></div>
+</header>
+<div class="dr"><div class="dr__b"></div><div class="dr__p" role="dialog" aria-modal="true" aria-label="Меню">
+<button class="dr__x" type="button" aria-label="Закрыть меню">&times;</button>
+<a href="index.html">Главная</a><a href="moyka-krysh.html">Мойка крыш</a><a href="moyka-zaborov.html">Мойка заборов</a><a href="moyka-fasadov.html">Мойка фасадов</a><a href="pokraska.html">Покраска</a><a href="obrabotka-dereva.html">Обработка дерева</a><a href="process.html">Как работаем</a><a href="stoimost.html">Стоимость</a><a href="voprosy.html">Вопросы</a><a href="kontakty.html">Контакты</a><a href="politika.html">Политика</a>
+<a class="btn btn--g" href="tel:+375336374764" style="margin-top:10px">+375 (336) 374-764</a>
+</div></div>
+<main id="main">
+<section class="phero"><div class="w">
+  <div class="crumbs"><a href="index.html">Главная</a> · Мойка крыш</div>
+  <h1>Мойка крыш</h1>
+  <p class="phero__lead">Моем кровлю от грязи, мха, плесени и налёта. Покрытие не повреждаем. Если нужно — красим крышу.</p>
+  <div class="phero__cta"><a class="btn btn--g" href="tel:+375336374764">Позвонить: +375 (336) 374-764</a><a class="btn btn--o" href="viber://chat?number=%2B375336374764">Написать в Viber</a></div>
+</div></section>
+
+<section class="sec"><div class="w"><div class="split">
+  <div class="split__l">
+    <div class="sec__k">Что входит</div>
+    <h2>Работаем по шагам</h2>
+    <ul class="chk"><li>Мойка кровли от грязи и налёта</li><li>Удаление мха и плесени</li><li>Проверяем, что покрытие целое</li><li>При необходимости — покраска крыши</li><li>Убираем за собой территорию</li></ul>
+  </div>
+  <div><img src="assets/img/hero.jpg" alt="Мойка крыш" loading="lazy" decoding="async"></div>
+</div></div></section>
+
+<section class="sec sec--soft"><div class="w">
+  <div class="head"><div class="sec__k">Почему мы</div><h2 class="sec__h">Чистая крыша — долгий срок службы!</h2></div>
+  <div class="rows"><div class="row"><b>01</b><div><h3>Профессиональное оборудование</h3><p>Моем оборудованием высокого давления и подбираем режим под поверхность.</p></div></div><div class="row"><b>02</b><div><h3>Безопасно для поверхностей</h3><p>Не повреждаем покрытие крыши, краску и дерево.</p></div></div><div class="row"><b>03</b><div><h3>Аккуратно на участке</h3><p>Не пачкаем стены, окна и растения, убираем за собой.</p></div></div><div class="row"><b>04</b><div><h3>Гарантия результата</h3><p>Если что-то не устроит — скажите, поправим.</p></div></div></div>
+</div></section>
+<section class="sec"><div class="w">
+  <div class="head"><div class="sec__k">Вопросы</div><h2 class="sec__h">Частые вопросы</h2></div>
+  <div class="faq"><details open><summary>Мох на крыше — это опасно?</summary><p>Мох задерживает влагу, покрытие быстрее разрушается. Поэтому его убирают и не дают появиться снова.</p></details><details><summary>Какие крыши моете?</summary><p>Работаем с кровельными покрытиями, которые можно мыть без повреждения. По фото скажем точно.</p></details><details><summary>Красите крыши?</summary><p>Да, покраска крыш — в списке работ.</p></details></div>
+</div></section>
+<section class="sec"><div class="w"><div class="cta">
+  <div><h2>Посчитаем по фото объекта</h2><p>Пришлите фото крыши, забора, фасада или деревянной поверхности — скажем, что нужно: только мойка, мойка с покраской или обработка защитным составом.</p></div>
+  <div class="cta__r">
+    <a class="btn btn--y" href="tel:+375336374764">Позвонить</a>
+    <a class="btn btn--gh" href="viber://chat?number=%2B375336374764">Написать в Viber</a>
+    <span class="cta__p">+375 (336) 374-764</span>
+  </div>
+</div></div></section>
+
+</main>
+<footer class="ft"><div class="w">
+  <div class="ft__g">
+    <div>
+      <b>Чистый дом</b>
+      <div>мойка · покраска · обработка дерева</div>
+      <p style="margin-top:12px">Мойка крыш, заборов и фасадов, покраска и обработка дерева. Работаем по Минской области и Минску.</p>
+      <p class="ft__p" style="margin-top:14px"><a href="tel:+375336374764">+375 (336) 374-764</a></p>
+    </div>
+    <div>
+      <b>Услуги</b>
+      <div><a href="moyka-krysh.html">Мойка крыш</a></div>
+      <div><a href="moyka-zaborov.html">Мойка заборов</a></div>
+      <div><a href="moyka-fasadov.html">Мойка фасадов</a></div>
+      <div><a href="pokraska.html">Покраска</a></div>
+      <div><a href="obrabotka-dereva.html">Обработка дерева</a></div>
+    </div>
+    <div>
+      <b>Информация</b>
+      <div><a href="process.html">Как работаем</a></div>
+      <div><a href="stoimost.html">Стоимость</a></div>
+      <div><a href="voprosy.html">Вопросы</a></div>
+      <div><a href="kontakty.html">Контакты</a></div>
+      <div><a href="politika.html">Политика</a></div>
+    </div>
+  </div>
+  <div class="ft__b"><span>© 2026 Чистый дом · Минская область и Минск</span><span>Информация на сайте не является публичной офертой.</span></div>
+</div></footer>
+<div class="mbar">
+  <a href="tel:+375336374764">Позвонить</a>
+  <a href="viber://chat?number=%2B375336374764">Viber</a>
+  <a href="https://t.me/">Telegram</a>
+</div>
+<script src="assets/js/main.v1.js" defer></script>
+</body>
+</html>
